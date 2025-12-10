@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Configurações - Fasicomércio</title>
+  <link rel="stylesheet" href="configuracao.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Roboto&family=Georgia&family=Courier+New&family=Arial&display=swap" rel="stylesheet" />
+</head>
+<body class="theme-light">
+
+  <!-- ALERTA FLUTUANTE -->
+  <div id="alertBox" class="alert-box">✔️ Configurações salvas com sucesso!</div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo-area" id="headerLogo">
+      <img src="" alt="Logo Fasicomércio" id="headerLogoImg" />
+      <span id="systemName">Fasicomércio</span>
+    </div>
+    <div class="user-info">
+      👤 <span id="activeUser">Usuário</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <button>Início</button>
+      <button>Produtos</button>
+      <button>Meus Pedidos</button>
+      <button class="active">Configurações</button>
+      <button>Estoque</button>
+      <button class="logout">Sair</button>
+    </aside>
+
+    <!-- CONTEÚDO -->
+    <main class="content">
+      <div class="card">
+        <h2>Configurações</h2>
+
+        <!-- Tema -->
+        <div class="setting">
+          <h3>Tema do Sistema</h3>
+          <select id="themeSelect">
+            <option value="light">Claro</option>
+            <option value="dark">Escuro</option>
+          </select>
+        </div>
+
+        <!-- Idioma -->
+        <div class="setting">
+          <h3>Idioma do Sistema</h3>
+          <select id="languageSelect">
+            <option value="pt">Português</option>
+            <option value="en">English</option>
+            <option value="es">Español</option>
+          </select>
+        </div>
+
+        <!-- Cores -->
+        <div class="setting">
+          <h3>Cor Padrão</h3>
+          <div class="color-options">
+            <div class="color-btn blue" data-color="#335e9e"></div>
+            <div class="color-btn red" data-color="#f7a1a1"></div>
+            <div class="color-btn green" data-color="#a8e6a3"></div>
+            <div class="color-btn yellow" data-color="#fff3b0"></div>
+            <div class="color-btn purple" data-color="#d7b3f9"></div>
+            <div class="color-btn pink" data-color="#f9c0d9"></div>
+            <div class="color-btn orange" data-color="#ffd6a5"></div>
+          </div>
+        </div>
+
+        <!-- Fonte -->
+        <div class="setting">
+          <h3>Fonte do Sistema</h3>
+          <select id="fontSelect">
+            <option value="'Montserrat', sans-serif">Montserrat</option>
+            <option value="'Arial', sans-serif">Arial</option>
+            <option value="'Georgia', serif">Georgia</option>
+            <option value="'Courier New', monospace">Courier New</option>
+            <option value="'Roboto', sans-serif">Roboto</option>
+          </select>
+        </div>
+
+        <!-- Tamanho da Fonte -->
+        <div class="setting">
+          <h3>Tamanho da Fonte</h3>
+          <input type="range" id="fontSize" min="12" max="22" value="16" />
+        </div>
+
+        <!-- Logo -->
+        <div class="setting">
+          <h3>Upload de Logo</h3>
+          <input type="file" id="logoInput" accept="image/*" />
+          <div id="logoPreview"></div>
+        </div>
+
+        <!-- Usuário Único -->
+        <div class="setting">
+          <h3>Usuário do Sistema</h3>
+          <input type="text" id="userInput" placeholder="Nome do usuário" />
+          <button id="removeUserBtn">Remover Usuário</button>
+        </div>
+
+        <!-- Botões -->
+        <div class="setting">
+          <button id="saveBtn">Salvar Configurações</button>
+          <button id="resetBtn">Redefinir Configurações</button>
+          <button id="exportBtn">Exportar Configurações</button>
+        </div>
+
+        <!-- Relatório -->
+        <div class="setting">
+          <h3>Relatório de Alterações</h3>
+          <div id="reportArea" class="report-box"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="configuracao.js"></script>
+</body>
+</html>
